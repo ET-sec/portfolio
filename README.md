@@ -1,62 +1,39 @@
-# Emmanuel Tigoue - AI Security Engineer Portfolio
+# Emmanuel Tigoue, AI Security Engineer
 
-[![Live Site](https://img.shields.io/badge/Site-Live-3dff8b?style=flat-square)](https://et-sec.github.io/portfolio/)
-[![CISSP](https://img.shields.io/badge/CISSP-Certified-ffc247?style=flat-square)](https://www.credly.com/users/emmanuel-tigoue)
-[![SecurityX](https://img.shields.io/badge/SecurityX-Certified-3dff8b?style=flat-square)](https://www.credly.com/users/emmanuel-tigoue)
-[![SSCP](https://img.shields.io/badge/SSCP-Certified-3dff8b?style=flat-square)](https://www.credly.com/users/emmanuel-tigoue)
-[![CCNA](https://img.shields.io/badge/CCNA-Certified-3dff8b?style=flat-square)](https://www.credly.com/users/emmanuel-tigoue)
+This repository serves the portfolio at [et-sec.github.io/portfolio](https://et-sec.github.io/portfolio/). I build and break agentic AI systems, then ship the guardrails and audit trails that survive a compliance review.
 
-Portfolio for AI security engineering work: a multi-cloud reference platform, its threat model, the AI trust boundary, and the GRC library that documents it. The same platform design carried across three clouds as Terraform: AWS, then DigitalOcean, now Oracle Cloud ARM.
+## What is on the page
 
-## What's Here
+The page tells one story in eight chapters, and each chapter opens into the detail behind it.
 
-### Platform
-Seven architecture views drawn from the reference design, each with its own full-size page under `views/`. Every box is clickable and opens the controls behind it, its status today, and the file that proves it:
+- Meet: who I am, the resume, and the 30 second read.
+- Build: the platform I architected and secure, as a 3D model with its four flows, plus seven architecture views (topology, multicloud planes, identity and access, threat model, control layers, AI trust, and the authorization boundary).
+- Break: the kill chain walkthrough, drawn as a route that plays one phase at a time; the STRIDE threat inventory; the attack paths; and the control framework mapping.
+- Guard: three changes the gate refuses, two by policy and one by a person, and the five tradeoffs I made and wrote down.
+- Prove: the GRC library, control status by NIST 800-53 family, and the response flow for a compromised container.
+- Person: my photograph, my path and my writing.
+- Career: experience, certifications and education.
+- Ask: the resume, LinkedIn, GitHub and email.
 
-- [Topology and flows](https://et-sec.github.io/portfolio/views/topology.html)
-- [Multi-cloud planes](https://et-sec.github.io/portfolio/views/multi-cloud.html)
-- [Threat model](https://et-sec.github.io/portfolio/views/threat-model.html)
-- [Identity and access](https://et-sec.github.io/portfolio/views/identity-access.html)
-- [AI trust boundary](https://et-sec.github.io/portfolio/views/ai-trust.html)
-- [Control layers](https://et-sec.github.io/portfolio/views/control-layers.html)
-- [Authorization boundary](https://et-sec.github.io/portfolio/views/authorization-boundary.html)
+Every platform number on the page traces to the public repository, [cyber-squire1](https://github.com/ET-sec/cyber-squire1).
 
-Every view is sanitized: no addresses, ports, hostnames, account IDs, or image versions. Live state per control lives in the POA&M, not on the drawings.
+## What is in this repository
 
-### Certifications, Experience, Education
-Cert cards with Credly verification links. Two roles, each a plain list of results: CoreDirective (AI Security Engineer) and Texaco (IT Security and Operations Manager).
-
-### Security Engineering
-Threat model view, STRIDE decomposition (29 threats), attack trees (7 paths), red team walkthrough, framework coverage matrix, identity and access view, application security proof cards linking to the GRC documents.
-
-### AI Security and Governance
-Framework cards (ISO 42001, ISO 27701, NIST AI RMF), the AI trust view, a shipped Falco rule with its breakdown, and an interactive deployment decision tree.
-
-### GRC
-Control layers view, 57-document library stats, NIST 800-53 coverage by family, POA&M scorecard, IR flowchart, authorization boundary view.
-
-## How the numbers and drawings stay true
-
-- Numbers on the page sit inside `<!-- METRIC:key -->` markers and are written from `metrics.yaml` in the [cyber-squire1](https://github.com/ET-sec/cyber-squire1) repo by `scripts/sync_portfolio.py`.
-- Six views are generated from Python data files in `docs/architecture/views/` of the same repo (`render_views.py`); the topology view is hand-authored beside them. `scripts/sync_views.py` publishes them here, writing `views/*.html` and the inline `<!-- VIEW:slug -->` blocks in `index.html`. `--check` fails on drift and runs in that repo's `portfolio-sync` workflow.
-- Change a fact once in the source repo, regenerate, sync, open a PR.
-
-## Stack
-
-Single `index.html` with CSS and JS inline, plus seven standalone view pages. No build step, no dependencies. Google Fonts (IBM Plex Sans, JetBrains Mono). Dark and light themes.
-
-## What is in this repo
-
-- `index.html`: the whole site, one page.
-- `views/`: the seven full-size view pages, generated upstream (do not hand-edit).
-- `Emmanuel_Tigoue_AISecurity_Engineer.pdf`: the resume the site links to.
+- `index.html`: the whole page, with its styles and scripts inline. It sets no cookie, works with scripts off and honors reduced motion.
+- `views/`: each architecture view as a plain page, at the address it had on the earlier site. With scripts on, it opens the same view on the page.
+- `parts/`: the full detail behind each architecture view, loaded only when that view opens.
+- `model-still.svg`: the picture of the platform model shown when scripts are off.
+- `vendor/fonts/`: Chivo and Chivo Mono, served from this site, with their SIL Open Font License files.
+- `Emmanuel_Tigoue_AISecurity_Engineer.pdf`: the resume the page links to.
 - `emmanuel-tigoue.jpg`, `favicon.svg`: the photo on the page and the tab icon.
-- `robots.txt`, `sitemap.xml`, `.well-known/security.txt`: crawler rules, the page list for search engines, and the security contact.
+- `sitemap.xml`: the page list for search engines.
+- `robots.txt`, `.well-known/security.txt`: the crawler rules and the security contact files.
+- `.nojekyll`: tells GitHub Pages to serve every file as it is.
 
 ## Links
 
-- **Live:** [et-sec.github.io/portfolio](https://et-sec.github.io/portfolio/)
-- **Resume:** [PDF](Emmanuel_Tigoue_AISecurity_Engineer.pdf)
-- **Infrastructure repo:** [cyber-squire1](https://github.com/ET-sec/cyber-squire1) (GRC library, CI/CD pipelines, Terraform, view generators)
-- **LinkedIn:** [Emmanuel Tigoue](https://www.linkedin.com/in/emmanuel-tigoue)
-- **Credly:** [Certifications](https://www.credly.com/users/emmanuel-tigoue)
+- Live: [et-sec.github.io/portfolio](https://et-sec.github.io/portfolio/)
+- Resume: [PDF](Emmanuel_Tigoue_AISecurity_Engineer.pdf)
+- Infrastructure and GRC repository: [cyber-squire1](https://github.com/ET-sec/cyber-squire1)
+- LinkedIn: [Emmanuel Tigoue](https://www.linkedin.com/in/emmanuel-tigoue)
+- Credly: [Certifications](https://www.credly.com/users/emmanuel-tigoue)
