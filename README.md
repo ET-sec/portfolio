@@ -1,6 +1,6 @@
 # Emmanuel Tigoue - AI Security Engineer Portfolio
 
-[![Live Site](https://img.shields.io/badge/Site-Live-3dff8b?style=flat-square)](https://et-sec.github.io/portfolio/)
+[![Live Site](https://img.shields.io/badge/Site-Live-3dff8b?style=flat-square)](https://emmanueltigoue.com/)
 [![CISSP](https://img.shields.io/badge/CISSP-Certified-ffc247?style=flat-square)](https://www.credly.com/users/emmanuel-tigoue)
 [![SecurityX](https://img.shields.io/badge/SecurityX-Certified-3dff8b?style=flat-square)](https://www.credly.com/users/emmanuel-tigoue)
 [![SSCP](https://img.shields.io/badge/SSCP-Certified-3dff8b?style=flat-square)](https://www.credly.com/users/emmanuel-tigoue)
@@ -13,13 +13,13 @@ Portfolio for AI security engineering work: a multi-cloud reference platform, it
 ### Platform
 Seven architecture views drawn from the reference design, each with its own full-size page under `views/`. Every box is clickable and opens the controls behind it, its status today, and the file that proves it:
 
-- [Topology and flows](https://et-sec.github.io/portfolio/views/topology.html)
-- [Multi-cloud planes](https://et-sec.github.io/portfolio/views/multi-cloud.html)
-- [Threat model](https://et-sec.github.io/portfolio/views/threat-model.html)
-- [Identity and access](https://et-sec.github.io/portfolio/views/identity-access.html)
-- [AI trust boundary](https://et-sec.github.io/portfolio/views/ai-trust.html)
-- [Control layers](https://et-sec.github.io/portfolio/views/control-layers.html)
-- [Authorization boundary](https://et-sec.github.io/portfolio/views/authorization-boundary.html)
+- [Topology and flows](https://emmanueltigoue.com/views/topology.html)
+- [Multi-cloud planes](https://emmanueltigoue.com/views/multi-cloud.html)
+- [Threat model](https://emmanueltigoue.com/views/threat-model.html)
+- [Identity and access](https://emmanueltigoue.com/views/identity-access.html)
+- [AI trust boundary](https://emmanueltigoue.com/views/ai-trust.html)
+- [Control layers](https://emmanueltigoue.com/views/control-layers.html)
+- [Authorization boundary](https://emmanueltigoue.com/views/authorization-boundary.html)
 
 Every view is sanitized: no addresses, ports, hostnames, account IDs, or image versions. Live state per control lives in the POA&M, not on the drawings.
 
@@ -55,7 +55,7 @@ Single `index.html` with CSS and JS inline, plus seven standalone view pages. No
 
 ## Links
 
-- **Live:** [et-sec.github.io/portfolio](https://et-sec.github.io/portfolio/)
+- **Live:** [emmanueltigoue.com](https://emmanueltigoue.com/)
 - **Resume:** [PDF](Emmanuel_Tigoue_AISecurity_Engineer.pdf)
 - **Infrastructure repo:** [cyber-squire1](https://github.com/ET-sec/cyber-squire1) (GRC library, CI/CD pipelines, Terraform, view generators)
 - **LinkedIn:** [Emmanuel Tigoue](https://www.linkedin.com/in/emmanuel-tigoue)
